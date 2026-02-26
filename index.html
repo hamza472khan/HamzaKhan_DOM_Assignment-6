@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HamzaKhan_DOM_Assignment-6</title>
+    <link rel="stylesheet" href="styles.css">
+    <script async src="script.js"></script>
+</head>
+<body>
+    
+    Hamza Khan - DOM Assignment 6
+</h1>
+    <h1>Task 1: Prevent Form Submission</h1>
+    <form id="myForm">
+        <input type="text" id="name" placeholder="Name">
+        <input type="text" id="email" placeholder="Email">
+        <button type="submit">Submit</button>
+    </form>
+    </h1>
+    <!-- task-2 -->
+    <h1>Task 2: Required Field Validation</h1>
+    <form id="myForm2">
+        <input type="text" id="name2" placeholder="Name *">
+        <input type="text" id="email2" placeholder="Email*">
+        <button type="submit">Submit</button>
+    </form>
+
+    <!-- task-3 -->
+     <h1>Task 3: Email validation</h1>
+     <form action="" id="emailForm">
+        <label for="">Email</label>
+        <input type="text" id="emailInput" placeholder="Email*">
+        <button type="submit">Submit</button>
+        <p id="messageArea"></p>
+     </form>
+     <!-- Task-4 -->
+        <h1>Task 4: Email And Password Validation</h1>
+
+        <form action="" id="emailPasswordForm">
+            <div>
+                <label>Email:</label><br>
+                <input type="text" id="userEmail" placeholder="email@example.com">
+            </div><br>
+    
+            <div>
+                <label>Password:</label><br>
+                <input type="password" id="userPass" placeholder="Min 6 characters">
+            </div><br>
+    
+            <button type="submit">Submit</button>
+            </form>
+       
+            <!-- task-5 -->
+             <h1>Task-5: Error message using DOM</h1>
+             <!-- error message using dom -->
+             <form id="registrationForm">
+                 <input type="text" id="userEmail" placeholder="Email"><br><br>
+                <input type="password" id="userPass" placeholder="Password"><br><br>
+                <button type="submit">Register</button>
+            </form>
+        
+            <!-- Error/Success message container -->
+            <p id="feedback" class="error"></p>
+
+            <!--  task-6 --->
+            <h1>Task-6: Reset Button</h1>
+            <form id="registrationForm">
+                <input type="text" id="userEmail" placeholder="Email"><br><br>
+                <input type="password" id="userPass" placeholder="Password"><br><br>
+                
+                
+                <!-- 1. Added Reset Button -->
+                
+                <button type="reset" id="resetBtn">Reset</button>
+            </form>
+            <!-- Paragraph for feedback -->
+            <p id="feedback" class="error"></p>
+            
+
+            
+            
+                <h1>Form With All Functionality</h1>
+                <h2>User Registration Form</h2>
+            <div class="form-container">
+                <h1>Student Admission Form</h1>
+                <form action="" id="admissionForm">
+                    <!-- Name Fields -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">First Name <span class="required">*</span></label>
+                            <input type="text" id="fname" name="fname" placeholder="Enter your first name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name <span class="required">*</span></label>
+                            <input type="text" id="lname" name="lname" placeholder="Enter your last name" required>
+                        </div>
+                    </div>
+            
+                    <!-- Age and Date of Birth -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="age">Age <span class="required">*</span></label>
+                            <input type="number" id="age" name="age" placeholder="Enter your age" min="1" max="100" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dob">Date of Birth <span class="required">*</span></label>
+                            <input type="date" id="dob" name="dob" required>
+                        </div>
+                    </div>
+            
+                    <!-- Profile Image -->
+                    <div class="form-group form-row full">
+                        <label for="profile">Profile Image <span class="required">*</span></label>
+                        <div class="profile-upload">
+                            <input type="file" id="profile" name="profile" accept="image/*" required>
+                        </div>
+                    </div>
+            
+                    <!-- Gender -->
+                    <div class="form-group form-row full">
+                        <label>Gender <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="male" name="gender" value="male" required>
+                                <label for="male">Male</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="female" name="gender" value="female">
+                                <label for="female">Female</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="other" name="gender" value="other">
+                                <label for="other">Other</label>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- City Dropdown -->
+                    <div class="form-group form-row full">
+                        <label for="city">City <span class="required">*</span></label>
+                        <select id="city" name="city" required>
+                            <option value="">-- Select City --</option>
+                            <option value="karachi">Karachi</option>
+                            <option value="lahore">Lahore</option>
+                            <option value="islamabad">Islamabad</option>
+                            <option value="rawalpindi">Rawalpindi</option>
+                            <option value="multan">Multan</option>
+                            <option value="hyderabad">Hyderabad</option>
+                            <option value="faisalabad">Faisalabad</option>
+                            <option value="peshawar">Peshawar</option>
+                        </select>
+                    </div>
+            
+                    <!-- Address -->
+                    <div class="form-group form-row full">
+                        <label for="address">Address <span class="required">*</span></label>
+                        <textarea id="address" name="address" placeholder="Enter your complete address" required></textarea>
+                    </div>
+            
+                    <!-- CV Upload -->
+                    <div class="form-group form-row full">
+                        <label for="cv">Upload CV (PDF/DOC) <span class="required">*</span></label>
+                        <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+                    </div>
+            
+                    <!-- Acknowledgement Checkbox -->
+                    <div class="form-group form-row full">
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="acknowledgement" name="acknowledgement" required>
+                                <label for="acknowledgement">I acknowledge that all information provided is true and correct <span class="required">*</span></label>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Buttons -->
+                    <div class="button-group">
+                        <button type="reset" class="btn-reset">Clear Form</button>
+                        <button type="submit" class="btn-submit">Submit Application</button>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Table Results Container -->
+            <div id="tableContainer" class="table-results-container"></div>
+            
+            <p id="errorMessage" style="color: red;"></p>
+            <h1>
+</body>
+</html>
